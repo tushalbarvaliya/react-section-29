@@ -1,5 +1,7 @@
 import React, { createContext, useContext, useState } from "react";
 import AccordionItem from "./AccordionItem";
+import AccordionContent from "./AccordionContent";
+import AccordionTitle from "./AccordionTItle";
 
 const accordionContext = createContext();
 
@@ -16,20 +18,13 @@ export function useAccordionContext() {
 
 const Accordion = ({ className, children }) => {
   const [openId, setOpenId] = useState();
-  // const openItem = (id) => {
-  //   setOpenId(id);
-  // };
-  // const closeItem = () => {
-  //   setOpenId(null);
-  // };
+
 
   function toggle(id) {
     setOpenId((prevId) => (prevId == id ? null : id));
   }
   const contextValue = {
     openId: openId,
-    // openItem,
-    // closeItem,
     toggle,
   };
   return (
@@ -41,4 +36,6 @@ const Accordion = ({ className, children }) => {
 
 export default Accordion;
 
-Accordion.item = AccordionItem;
+Accordion.Item = AccordionItem;
+Accordion.Title = AccordionTitle;
+Accordion.Content = AccordionContent;

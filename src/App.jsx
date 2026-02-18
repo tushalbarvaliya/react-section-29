@@ -1,5 +1,4 @@
 import Accordion from "./components/Accordion";
-import AccordionItem from "./components/AccordionItem";
 
 function App() {
   return (
@@ -7,34 +6,36 @@ function App() {
       <section>
         <h2>Why Work with Us?</h2>
         <Accordion className={"accordion"}>
-          <Accordion.item
-            className={"accordion-item"}
-            id={'ee'}
-            title={"we got 20 years of experience"}
-          >
-            <article>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam
-                velit sint vel, repellat non ipsa.
-              </p>
-            </article>
-          </Accordion.item>
+          <Accordion.Item className={"accordion-item"}>
+            <Accordion.Title id={"ee"} className={"accordion-item-title"}>
+              we got 20 years of experience
+            </Accordion.Title>
+            <Accordion.Content id={"ee"} className={"accordion-item-content"}>
+              <article>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam
+                  velit sint vel, repellat non ipsa.
+                </p>
+              </article>
+            </Accordion.Content>
+          </Accordion.Item>
         </Accordion>
         <Accordion className={"accordion"}>
-          <Accordion.item
-          id={'jj'}
-            className={"accordion-item"}
-            title={"we got 20 years of experience"}
-          >
-            <article>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam
-                velit sint vel, repellat non ipsa.
-              </p>
-            </article>
-          </Accordion.item>
+          <Accordion.Item className={"accordion-item"}>
+            <Accordion.Title id={"jj"} className={"accordion-item-title"}>
+              we got 20 years of experience
+            </Accordion.Title>
+            <Accordion.Content id={"jj"} className={"accordion-item-content"}>
+              <article>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam
+                  velit sint vel, repellat non ipsa.
+                </p>
+              </article>
+            </Accordion.Content>
+          </Accordion.Item>
         </Accordion>
       </section>
     </main>
