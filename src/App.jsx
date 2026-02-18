@@ -7,7 +7,7 @@ function App() {
       <section>
         <h2>Why Work with Us?</h2>
         <Accordion className={"accordion"}>
-          <AccordionItem
+          <Accordion.item
             className={"accordion-item"}
             id={'ee'}
             title={"we got 20 years of experience"}
@@ -19,10 +19,10 @@ function App() {
                 velit sint vel, repellat non ipsa.
               </p>
             </article>
-          </AccordionItem>
+          </Accordion.item>
         </Accordion>
         <Accordion className={"accordion"}>
-          <AccordionItem
+          <Accordion.item
           id={'jj'}
             className={"accordion-item"}
             title={"we got 20 years of experience"}
@@ -34,7 +34,7 @@ function App() {
                 velit sint vel, repellat non ipsa.
               </p>
             </article>
-          </AccordionItem>
+          </Accordion.item>
         </Accordion>
       </section>
     </main>
